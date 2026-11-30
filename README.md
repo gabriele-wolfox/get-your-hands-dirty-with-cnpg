@@ -10,6 +10,11 @@ After a brief presentation (~30 min), attendees follow guided exercises on
 their own laptop using
 [cnpg-playground](https://github.com/cloudnative-pg/cnpg-playground).
 
+## Slides
+
+The introduction presentation is in [`slides/`](slides/), with one folder per
+event the workshop was delivered at. Pick the most recent one.
+
 ## Agenda
 
 The workshop is organized in 10 slots. Slots 1 through 4 should be followed
@@ -20,7 +25,7 @@ network. Don't worry if you don't finish everything during the session!
 
 | # | Slot | Description | Soundtrack |
 |:-:|:-----|:------------|:-----------|
-| 1 | [**Introduction to CNPG**](slides/introduction.pdf) | Presentation: the operator CRD, operand images and extensibility, suggested architectures, deployment options, monitoring, and recent features (declarative databases, major PG version upgrade, quorum failover, …) | *Welcome to the Jungle* , Guns N' Roses |
+| 1 | [**Introduction to CNPG**](slides/) | Presentation: the operator CRD, operand images and extensibility, suggested architectures, deployment options, monitoring, and recent features (declarative databases, major PG version upgrade, quorum failover, …) | *Welcome to the Jungle* , Guns N' Roses |
 | 2 | [**Deploy and inspect the operator**](content/02-deploy-and-inspect-the-operator.md) | Set up the environment, install the CNPG operator, explore the infrastructure | *Thunderstruck* , AC/DC |
 | 3 | [**Apply and inspect the Cluster CRD**](content/03-apply-and-inspect-the-cluster-crd.md) | Create PostgreSQL clusters (simple + with backup) and examine the provisioned resources | *Start Me Up* , The Rolling Stones |
 | 4 | [**Work with data**](content/04-work-with-data.md) | Connect to PostgreSQL, insert data, create a backup, and recover a new cluster from it | *Should I Stay or Should I Go* , The Clash |
