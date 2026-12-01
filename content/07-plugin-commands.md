@@ -57,7 +57,8 @@ This collects:
 - Operator logs
 - PVC and secret metadata
 
-The output can be saved and shared for support or troubleshooting.
+The command writes a `report_cluster_*.zip` file in the current directory,
+which can be shared for support or troubleshooting.
 
 ## Hibernate and resume
 
@@ -94,7 +95,8 @@ kubectl get pods -l cnpg.io/cluster=cluster-example -w
 
 ## Plugin install and upgrade
 
-You can check the installed operator version:
+You can check the version of the plugin you are running (the operator version
+is shown as `Manager Version` in `kubectl cnpg status`):
 
 ```bash
 kubectl cnpg version
@@ -120,7 +122,7 @@ kubectl cnpg install generate --control-plane | head -50
 | `kubectl cnpg report cluster` | Generate a diagnostic report |
 | `kubectl cnpg hibernate on/off` | Hibernate or resume a cluster |
 | `kubectl cnpg install generate` | Generate operator install manifests |
-| `kubectl cnpg version` | Show plugin and operator version |
+| `kubectl cnpg version` | Show the plugin version |
 
 ## Recap
 

@@ -53,8 +53,9 @@ You should see:
 Taints:  node-role.kubernetes.io/postgres:NoSchedule
 ```
 
-This separation mimics a production setup where database pods run on
-dedicated nodes.
+This separation mimics a production setup where database pods can run on
+dedicated nodes. Our simple manifests don't set a toleration, so in this
+workshop the PostgreSQL pods will be scheduled on the other workers.
 
 ## Install the cnpg kubectl plugin
 
